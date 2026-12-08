@@ -2,8 +2,8 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: 1
+- Thành viên và ngành: Đoàn Công Hải — Mobility / autonomous driving; Hà Lê Duy — Mobility / autonomous driving; Nguyễn Thiên Bảo — Mobility / autonomous driving
 
 ## A · Tổng hợp theo ngành
 
@@ -11,15 +11,13 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Mobility / autonomous driving (Đoàn Công Hải, Hà Lê Duy, Nguyễn Thiên Bảo) | Cao: AI trực tiếp điều khiển lái, tăng tốc và phanh trong vài giây ở tốc độ cao (kể cả tự quyết định thao tác sau va chạm với robotaxi), ảnh hưởng tính mạng và an toàn thân thể của người trong xe lẫn người đi đường không biết và không thể phản đối; sai một lần thường không thể đảo ngược. Thuộc 6 lĩnh vực AI rủi ro cao theo QĐ 33/2026. | Injury / loss of life (tổn hại thể chất nghiêm trọng, tử vong — lặp lại ở tất cả các case); Financial / regulatory / reputational loss (thu hồi hơn 2 triệu xe, đình chỉ giấy phép triển khai/thử nghiệm); Public safety & trust loss (tổn hại an toàn công cộng và niềm tin xã hội). | Có căn cứ: Safety system (tắt AEB, chặn phanh khẩn cấp, trì hoãn hành động 1 giây, giới hạn ODD lỏng lẻo) và Giao diện (UX) / giám sát người vận hành (thiếu cảnh báo gọi can thiệp, kiểm soát Autosteer chưa đủ nổi bật, nhân viên mất tập trung). Giả thuyết: Safety system ở case Cruise (chưa đủ dữ liệu); Model ở cả Uber ATG (không phân loại đúng người đi bộ, chưa rõ lớp khởi phát đầu tiên), Cruise (chưa đủ dữ liệu) và Tesla (nguồn không công bố chi tiết model). | Cao, ở 3 thời điểm: (1) Trước triển khai/cập nhật OTA: đội an toàn độc lập, SMS và cơ quan quản lý (Bộ GTVT / NHTSA / DMV) thẩm định rủi ro, ODD, thử xử lý sau va chạm và cảnh báo tài xế, có quyền chặn phát hành; (2) Trong lúc chạy: tài xế / safety driver giám sát liên tục có cảnh báo đủ sớm, theo dõi mức chú ý và quyền gạt; robotaxi tự giữ đứng yên sau va chạm để điều phối viên trực ca xem hình ảnh, khóa lệnh chạy lại và gọi cứu hộ; (3) Sau sự cố: trưởng an toàn/nhóm độc lập và cơ quan quản lý đối chiếu nhật ký cảm biến với video trước khi cho chạy lại hoặc quyết định thu hồi. |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Cả bàn cùng chọn ngành Mobility / autonomous driving (không có ngành khác để so sánh chéo) và đều thống nhất mức độ High stakes là Cao: AI trực tiếp điều khiển hành vi vật lý của xe ở tốc độ cao, tác động đến tính mạng của cả người không dùng sản phẩm (người đi bộ, người đi đường) và sai một lần thường không thể sửa lại. | Xe tự lái thử nghiệm của Uber ATG đâm tử vong người đi bộ ở Tempe, Arizona (2018) (Đoàn Công Hải & Nguyễn Thiên Bảo — Mobility / autonomous driving); Cruise Robotaxi kéo lê người đi bộ tại San Francisco (02/10/2023) (Hà Lê Duy — Mobility / autonomous driving) |
+| Harm nào hay lặp lại? | Harm lặp lại nhiều nhất xuyên suốt các case là Injury / loss of life (tổn hại thể chất nghiêm trọng và tử vong đối với người đi bộ, người lái và hành khách), kèm theo Financial / regulatory / reputational loss cho doanh nghiệp (thu hồi xe diện rộng, đình chỉ giấy phép thử nghiệm/triển khai). | Xe tự lái thử nghiệm của Uber ATG tại Tempe, Arizona (2018) (Đoàn Công Hải & Nguyễn Thiên Bảo — Mobility / autonomous driving); Cruise Robotaxi kéo lê người đi bộ tại San Francisco (2023) (Hà Lê Duy — Mobility / autonomous driving); Tesla Autopilot EA22-002 & thu hồi 23V-838 (Đoàn Công Hải, Hà Lê Duy & Nguyễn Thiên Bảo — Mobility / autonomous driving) |
+| Layer nào hay bắt đầu lỗi? | Hai lớp có căn cứ lặp lại nhiều nhất là Safety system (tắt AEB, chặn phanh khẩn cấp, giới hạn vùng hoạt động lỏng lẻo) và Giao diện (UX) / giám sát người vận hành (thiếu cảnh báo nổi bật dẫn tới tin AI quá mức / over-reliance). Riêng lớp Model phần lớn mới dừng ở mức giả thuyết do các báo cáo công khai chưa công bố chi tiết kiến trúc hoặc nguyên nhân kỹ thuật nội bộ. | Tai nạn xe tự lái thử nghiệm Uber ATG tại Tempe, Arizona (2018) (Nguyễn Thiên Bảo & Đoàn Công Hải — Mobility / autonomous driving); Tesla Autopilot EA22-002 & 23V-838 (Đoàn Công Hải & Nguyễn Thiên Bảo — Mobility / autonomous driving); Cruise Robotaxi tại San Francisco (2023) (Hà Lê Duy — Mobility / autonomous driving — lớp Safety system là giả thuyết) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | Ngành Mobility / autonomous driving bắt buộc phải có guardrail kỹ thuật cưỡng chế (AEB, giữ xe đứng yên sau va chạm, giới hạn ODD) và human-in-the-loop thực chất ở cả 3 giai đoạn (trước phát hành/OTA, giám sát liên tục khi chạy, rà soát sau sự cố), vì giao trách nhiệm cho con người một cách hình thức dễ thất bại khi xảy ra tình huống khẩn cấp trong vài giây. | Xe tự lái thử nghiệm của Uber ATG tại Tempe, Arizona (2018) (Đoàn Công Hải & Nguyễn Thiên Bảo — Mobility / autonomous driving); Cruise Robotaxi tại San Francisco (2023) (Hà Lê Duy — Mobility / autonomous driving); Tesla Autopilot EA22-002 & 23V-838 (Đoàn Công Hải, Hà Lê Duy & Nguyễn Thiên Bảo — Mobility / autonomous driving) |

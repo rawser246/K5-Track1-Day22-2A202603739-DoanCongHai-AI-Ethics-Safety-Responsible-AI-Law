@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Xe tự lái thử nghiệm của Uber ATG đâm tử vong người đi bộ ở Tempe, Arizona (2018)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Uber Technologies, Inc. · Advanced Technologies Group (ATG) · hệ thống lái tự động đang phát triển (developmental automated driving system, ADS) lắp trên xe Volvo XC90 2017 đã cải tạo |
+| 2. Thời gian, địa điểm / bối cảnh | 18/03/2018, 21:58 · đường N. Mill Avenue, Tempe, Arizona, Mỹ · xe đang chạy thử nghiệm trên tuyến cố định, chế độ tự lái, có một người vận hành (operator) ngồi ghế lái để giám sát |
+| 3. AI được dùng để làm gì | Tự điều khiển xe: phát hiện và phân loại vật thể bằng cảm biến, dự đoán đường đi của vật thể, lập kế hoạch chuyển động, lái và phanh; người vận hành chỉ can thiệp khi cần |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra:** xe đâm một người đi bộ dắt xe đạp băng qua đường ngoài vạch kẻ; người đi bộ tử vong. ADS phát hiện người này nhưng không bao giờ phân loại đúng là người đi bộ; thiết kế không cho phanh khẩn cấp mà dựa vào người vận hành; người vận hành đang nhìn điện thoại. NTSB kết luận nguyên nhân chính là người vận hành mất tập trung, các yếu tố góp phần gồm văn hóa an toàn yếu của Uber ATG. |
+| 5. Số liệu có nguồn | 5,6 giây: thời điểm ADS phát hiện người đi bộ trước va chạm [1] · 45 mph: tốc độ xe khi tới gần điểm va chạm [1] · khoảng 1 giây: người vận hành mới nhìn lại đường trước va chạm [1] · 0,02 giây: người vận hành bắt đầu đánh lái trước va chạm, lúc xe chạy 39 mph [1] · khoảng 19 phút: xe đã chạy ở chế độ tự lái trước tai nạn [1] · 1 người chết (người đi bộ 49 tuổi) [1] · 37 vụ va chạm của xe Uber ở chế độ tự lái trước vụ tai nạn chết người, phần lớn không do lỗi công nghệ [2] |
+| 6. Nguồn | [1] "Collision Between Vehicle Controlled by Developmental Automated Driving System and Pedestrian, Tempe, Arizona, March 18, 2018" (Highway Accident Report NTSB/HAR-19/03) · NTSB · thông qua 19/11/2019 · https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1903.pdf <br> [2] "Uber's Self-Driving Car That Killed Pedestrian Lacked Tech to Detect Jaywalkers" · Insurance Journal (bài của Bloomberg) · 07/11/2019 · https://www.insurancejournal.com/news/national/2019/11/07/547839.htm |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (NTSB [1]): ADS phát hiện người đi bộ 5,6 giây trước va chạm nhưng không phân loại đúng và không dự đoán được đường đi; thiết kế không kích hoạt phanh khẩn cấp mà dựa vào người vận hành; Uber đã tắt hệ thống cảnh báo va chạm và phanh khẩn cấp tự động của Volvo; người vận hành nhìn điện thoại; Uber ATG thiếu cơ chế đánh giá rủi ro và giám sát người vận hành. Theo [2], thiết kế hệ thống "không tính tới người đi bộ băng qua đường ngoài vạch kẻ". **Nhận định của tôi:** người vận hành ở đây là "human in the loop" chỉ trên giấy; khi công ty bỏ người thứ hai trên xe và hiếm khi xem lại video giám sát, việc đẩy toàn bộ trách nhiệm phanh khẩn cấp sang một người đơn lẻ gần như chắc chắn sẽ thất bại vào một lúc nào đó. Lỗi không chỉ là model nhận diện sai mà là cả thiết kế an toàn của hệ thống. **Chưa có bằng chứng:** nếu ADS phân loại đúng ngay từ đầu thì có tránh được va chạm không (Uber chỉ nói phần mềm mới sẽ phát hiện sớm hơn, theo [2], đây là mô phỏng của chính Uber); 37 vụ va chạm trước đó có vụ nào cùng kiểu lỗi nhận diện không. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khoảng 5,6 giây từ lúc ADS phát hiện một vật thể băng qua đường ban đêm ngoài vạch kẻ tới lúc va chạm, khi hệ thống không phân loại được vật thể và không được phép tự phanh khẩn cấp, còn người vận hành đang nhìn điện thoại |
+| 2. Stakeholder bị ảnh hưởng | Người đi bộ (không dùng sản phẩm, chịu hại chính); người vận hành xe (nhân viên của Uber ATG); những người tham gia giao thông khác trên tuyến thử nghiệm; Uber ATG; cơ quan quản lý bang Arizona (ADOT) |
+| 3. Failure mode | **Tin AI quá mức (over reliance)** — có căn cứ: NTSB [1] nêu người vận hành bị phân tán thị giác kéo dài, "một tác động điển hình của automation complacency", và Uber ATG không có cơ chế kiểm soát hiện tượng này. **Không chuyển người / xử lý ca nguy hiểm sai (escalation failure)** — có căn cứ một phần: khi xác định va chạm sắp xảy ra, thiết kế không phanh khẩn cấp mà dựa vào người vận hành [1]. Ghi chú: lỗi nhận diện, phân loại sai người đi bộ là lỗi perception, không khớp hẳn kiểu nào trong 8 kiểu của slide. |
+| 4. Layer bắt đầu lỗi | **Safety system** (có căn cứ): thiết kế chặn phanh khẩn cấp và việc Uber tắt AEB của Volvo "đã bỏ đi một lớp dự phòng an toàn" [1]. **Model** (có căn cứ): ADS "không bao giờ phân loại đúng là người đi bộ" [1]; theo [2] thiết kế không tính tới người đi bộ băng ngang ngoài vạch kẻ. **Giao diện / giám sát người vận hành** (có căn cứ): bỏ người vận hành thứ hai, hiếm khi xem lại hành vi người vận hành [1]. Lớp nào bắt đầu trước thì nguồn không xếp thứ tự; theo tôi lỗi model chỉ gây chết người vì lớp safety system đã bị tháo. |
+| 5. Harm xảy ra là gì? | Người đi bộ: **đã xảy ra** — tử vong [1]. Người vận hành: **đã xảy ra** — không bị thương về thể chất [1], nhưng chịu trách nhiệm chính trong kết luận nguyên nhân của NTSB; hậu quả pháp lý cá nhân thì nguồn [1] không nói, tôi không kết luận. Người tham gia giao thông khác: **nguy cơ** — cùng thiết kế hệ thống chạy trên đường công cộng. Uber ATG: **đã xảy ra** — bị NTSB nêu văn hóa an toàn yếu, phải thay đổi tổ chức và kỹ thuật sau tai nạn [1]; thiệt hại tài chính cụ thể: nguy cơ, nguồn không nêu. |
+| 6. Harm lens | Injury (tổn hại thể chất, tử vong) · Financial / reputational loss cho doanh nghiệp |
+| 7. Severity | Nghiêm trọng: người đi bộ tử vong — "The pedestrian died in the crash" [1] |
+| 8. Scale | 1 người chết trong vụ này [1]; phạm vi rủi ro là đội xe thử nghiệm của Uber ATG trên đường công cộng Tempe, nguồn không nêu số xe và số người bị phơi nhiễm |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | 37 vụ va chạm của xe Uber ở chế độ tự lái trước vụ này, phần lớn không do lỗi công nghệ [2]; tử vong: 1 vụ trong dữ liệu nguồn đã dẫn |
+| 11. Vì sao? | Severity: nguồn chính thức [1] xác nhận tử vong. Scale: chỉ có số người chết của vụ này; không có số xe, số km thử nghiệm nên không tính được bao nhiêu người bị phơi nhiễm. Probability: nguồn không công bố số km chạy tự lái hay tỷ lệ phân loại sai, nên không tính được khả năng xảy ra trên mỗi km hay mỗi lần gặp người đi bộ. Frequency: con số 37 vụ là va chạm nói chung [2], đa số do xe khác gây ra, nên chỉ cho biết tần suất va chạm của đội xe, không phải tần suất kiểu lỗi nhận diện dẫn tới tử vong. |
